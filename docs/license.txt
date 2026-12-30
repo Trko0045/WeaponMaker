@@ -1,0 +1,21 @@
+FiveM Weapon Maker License
+Copyright (c) 2026 cmdrGreen. All rights reserved.
+
+FiveM Weapon Maker is free to use. It is not open source.
+
+You may:
+- download and use it at no cost, privately or for a community or server
+- use, change and share the weapon resources you make with it, as far as you have the rights to the models in them
+
+You may not, without written permission from cmdrGreen:
+- sell the tool, or put it behind a payment, subscription or donation
+- upload, mirror or redistribute it elsewhere (link to the official release page instead)
+- change, decompile or reuse its code, or publish a version based on it
+- remove this license or the copyright notice
+
+Third-party parts keep their own licenses, see THIRD_PARTY_NOTICES.txt.
+This license gives no rights to game content, brands or models owned by others.
+FiveM Weapon Maker is not affiliated with or endorsed by Rockstar Games or Cfx.re.
+
+The tool is provided "as is", without warranty of any kind. cmdrGreen is not liable for any
+damage or loss from using it, as far as the law allows.
