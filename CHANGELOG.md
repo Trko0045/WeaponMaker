@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.5
+
+- Project split into a private source folder and a public repository folder
+
+## 1.4.4
+
+- Updates and genuine check point to Trko0045/WeaponMaker
+- Say so when no release is published yet
+
 ## 1.4.3
 
 - License: free to use, not open source (© cmdrGreen)
