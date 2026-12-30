@@ -7,14 +7,14 @@ body:
     id: version
     attributes:
       label: Weapon Maker version
-      placeholder: '1.4.2'
+      placeholder: '1.4.6'
     validations:
       required: true
   - type: dropdown
     id: edition
     attributes:
       label: Edition
-      options: [Installed app, Portable app, Browser]
+      options: [Installed app, Portable app]
     validations:
       required: true
   - type: textarea
