@@ -25,7 +25,6 @@ Get it from [Releases](https://github.com/Trko0045/WeaponMaker/releases/latest):
 | ---------------------------------- | ------------------------------------------ |
 | `WeaponMaker-Setup-x.x.x.exe`      | Installed app, updates itself (recommended) |
 | `WeaponMaker-x.x.x-portable.exe`   | Runs without installing, no auto update    |
-| `WeaponMaker.html`                 | Runs in your browser                       |
 
 Only download it from this page. To check a file, open the Windows app and choose **Check a downloaded file**.
 

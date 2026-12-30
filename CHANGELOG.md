@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.6
+
+- Download only: Setup or portable. The browser version is no longer published
+
 ## 1.4.5
 
 - Project split into a private source folder and a public repository folder

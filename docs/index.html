@@ -10,71 +10,33 @@
   <body>
     <main>
       <h1>FiveM Weapon Maker</h1>
-      <p>Turn <code>.ydr</code> and <code>.ytd</code> model files into a ready add-on weapon resource.</p>
+      <p>Turn <code>.ydr</code> and <code>.ytd</code> model files into an add-on weapon resource. Free, for Windows.</p>
       <p>
-        <a class="button main" href="app/">Open in browser</a>
-        <a class="button" id="releases" hidden>Download for Windows</a>
-        <a class="button" id="issues" hidden>Report a bug or ask for a feature</a>
+        <a class="button main" href="https://github.com/Trko0045/WeaponMaker/releases/latest"
+          >Download Setup or portable</a
+        >
+        <a class="button" href="https://github.com/Trko0045/WeaponMaker/issues/new/choose"
+          >Report a bug or ask for a feature</a
+        >
       </p>
       <img src="preview.gif" alt="Turning a weapon and moving its attachments in the 3D preview" />
 
-      <h2>Make a weapon</h2>
+      <h2>How to use it</h2>
       <ol>
-        <li>Drop your model files in. Check which file is the body and which are attachments.</li>
+        <li>Drop in your model files and check which one is the body.</li>
+        <li>Set the name and the <b>Based on</b> type, then place the attachments.</li>
         <li>
-          Set the name, spawn name and <b>Based on</b> type. Choose the closest type: it sets animations, sound and
-          reload.
-        </li>
-        <li>
-          Download, unzip into <code>resources</code> and add <code>ensure your_resource_name</code> to your config.
+          Download the resource, unzip it into <code>resources</code> and add <code>ensure your_resource_name</code>.
         </li>
       </ol>
-
-      <h2>Place attachments</h2>
       <p>
-        Click an attachment or a dot, then drag the arrows or type values. <kbd>Ctrl</kbd>+<kbd>Z</kbd> undoes and
-        <kbd>Ctrl</kbd>+<kbd>Y</kbd> redoes. Moved points are saved into the model files when you download.
+        <b>ox_inventory:</b> copy the entries from the download's <code>README.txt</code> and give players the matching
+        ammo.
       </p>
 
-      <h2>ox_inventory</h2>
-      <p>
-        Each download has a <code>README.txt</code> with the lines for <code>data/weapons.lua</code>. Players need the
-        matching ammo item, for example <code>ammo-rifle</code>. Restart the server after editing.
-      </p>
-
-      <h2>Remove a weapon</h2>
-      <p>Click the ✕ on its tab twice. The ✕ next to a model file removes that file.</p>
-
-      <h2>Updates and genuine check</h2>
-      <p>
-        The installed Windows app updates itself. <b>Check a downloaded file</b> compares its SHA-256 with the files
-        published on GitHub.
-      </p>
-
-      <h2>Problems</h2>
-      <dl>
-        <dt>Reload does not work</dt>
-        <dd>Compare with a standard GTA weapon of the same type. Check the ammo item and the <b>Based on</b> type.</dd>
-        <dt>No 3D preview</dt>
-        <dd>Your browser or PC has 3D graphics turned off. The rest of the tool still works.</dd>
-      </dl>
       <p>
         <small>© 2026 cmdrGreen. Free to use, not open source. <a href="license.txt">License</a></small>
       </p>
     </main>
-    <script>
-      // on GitHub Pages the address tells which repository this is
-      const owner = location.hostname.endsWith('.github.io') && location.hostname.split('.')[0];
-      const repo = location.pathname.split('/')[1];
-      if (owner && /^[\w.-]+$/.test(repo))
-        for (const [id, path] of [
-          ['releases', 'releases/latest'],
-          ['issues', 'issues/new/choose']
-        ]) {
-          const a = document.getElementById(id);
-          a.href = `https://github.com/${owner}/${repo}/${path}`;
-          a.hidden = false;
-        }
-    </script>
   </body>
 </html>
