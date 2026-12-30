@@ -1,0 +1,50 @@
+name: Bug report
+description: Something does not work
+title: '[Bug] '
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Weapon Maker version
+      placeholder: '1.4.2'
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: Edition
+      options: [Installed app, Portable app, Browser]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you got.
+    validations:
+      required: true
+  - type: input
+    id: base
+    attributes:
+      label: '"Based on" type of the weapon'
+      placeholder: Carbine Rifle
+  - type: input
+    id: server
+    attributes:
+      label: Server setup
+      description: Inventory and weapon scripts, if it happens in game.
+      placeholder: ox_inventory
+  - type: textarea
+    id: logs
+    attributes:
+      label: Errors from F8 or the server console
+      description: Remove keys, tokens and IP addresses first.
+      render: text
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Before you send
+      options:
+        - label: I have not attached models or files I am not allowed to share.
+          required: true
