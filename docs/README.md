@@ -4,9 +4,9 @@ Turn `.ydr` and `.ytd` model files into a ready-to-use add-on weapon resource fo
 
 **Free to use. Not open source.** Your files stay on your PC.
 
-![Turning the weapon, hiding attachments and moving them in the 3D preview](docs/preview.gif)
+![Turning the weapon, hiding attachments and moving them in the 3D preview](https://raw.githubusercontent.com/Trko0045/WeaponMaker/main/docs/preview.gif)
 
-**[Download](../../releases/latest)** · **[Report a bug](../../issues/new?template=bug_report.yml)** · **[Request a feature](../../issues/new?template=feature_request.yml)**
+**[Download](https://github.com/Trko0045/WeaponMaker/releases/latest)** · **[Report a bug](https://github.com/Trko0045/WeaponMaker/issues/new?template=bug_report.yml)** · **[Request a feature](https://github.com/Trko0045/WeaponMaker/issues/new?template=feature_request.yml)**
 
 ## Features
 
@@ -19,7 +19,7 @@ Turn `.ydr` and `.ytd` model files into a ready-to-use add-on weapon resource fo
 
 ## Download
 
-Get it from [Releases](../../releases/latest):
+Get it from [Releases](https://github.com/Trko0045/WeaponMaker/releases/latest):
 
 | File                               | For                                        |
 | ---------------------------------- | ------------------------------------------ |
@@ -57,10 +57,10 @@ Copy the entries from the `README.txt` in your download into `ox_inventory/data/
 
 ## Feedback
 
-Use the [issue forms](../../issues/new/choose). Do not attach models or files you are not allowed to share, and remove keys and IP addresses from logs.
+Use the [issue forms](https://github.com/Trko0045/WeaponMaker/issues/new/choose). Do not attach models or files you are not allowed to share, and remove keys and IP addresses from logs.
 
 ## License
 
-© 2026 cmdrGreen. Free to use, not open source: no selling, re-uploading or reusing the code without permission. See [LICENSE](LICENSE).
+© 2026 cmdrGreen. Free to use, not open source: no selling, re-uploading or reusing the code without permission. See [LICENSE](https://github.com/Trko0045/WeaponMaker/blob/main/LICENSE).
 
 FiveM Weapon Maker is not affiliated with or endorsed by Rockstar Games or Cfx.re.
